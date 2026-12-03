@@ -185,7 +185,8 @@ footer{font-size:13px;color:var(--mut);text-align:center;padding:18px 16px}
   const $=id=>document.getElementById(id);
   const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   const state={mode:"rec",gym:"",kind:"gym"};
-  const fromHash=()=>{const h=location.hash.slice(1);if(h.startsWith("g-")){state.gym=h.slice(2).split("-").filter(Boolean).map(w=>w[0].toUpperCase()+w.slice(1)).join(" ");$("gym").value=state.gym;}};
+  const KINDS={g:"gym",b:"box",e:"pt"};
+  const fromHash=()=>{const h=location.hash.slice(1),k=KINDS[h[0]];if(k&&h[1]==="-"){state.kind=k;$("kind").value=k;state.gym=h.slice(2).split("-").filter(Boolean).map(w=>w[0].toUpperCase()+w.slice(1)).join(" ");$("gym").value=state.gym;}};
   const name=()=>state.gym.trim()||"Tu gimnasio";
   const scripts=()=>{const n=name(),w=WORDS[state.kind];return{
     rec:[

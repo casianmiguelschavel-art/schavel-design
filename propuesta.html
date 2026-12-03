@@ -147,8 +147,9 @@ tfoot td{font-weight:700;border-bottom:0}
   const f=d=>d.toLocaleDateString("es-ES",{day:"numeric",month:"long",year:"numeric"});
   const apply=()=>{
     const h=location.hash.slice(1);
-    const gym=h.startsWith("g-")?h.slice(2).split("-").filter(Boolean).map(w=>w[0].toUpperCase()+w.slice(1)).join(" "):"";
-    $("title").textContent=gym?`Campaña de recuperación de exsocios para ${gym}`:"Campaña de recuperación de exsocios para vuestro gimnasio";
+    const ok=/^[gbe]-/.test(h),who={g:"exsocios",b:"antiguos atletas",e:"antiguos clientes"}[h[0]]||"exsocios";
+    const gym=ok?h.slice(2).split("-").filter(Boolean).map(w=>w[0].toUpperCase()+w.slice(1)).join(" "):"";
+    $("title").textContent=gym?`Campaña de recuperación de ${who} para ${gym}`:"Campaña de recuperación de exsocios para vuestro gimnasio";
     $("meta").textContent=(gym?`Para ${gym} · `:"")+`Fecha: ${f(today)} · Válida hasta el ${f(until)}`;
   };
   $("copy").addEventListener("click",async()=>{try{await navigator.clipboard.writeText($("mail").textContent);$("copy").textContent="Copiado";}catch(_){$("copy").textContent="Cópialo de la izquierda";}setTimeout(()=>$("copy").textContent="Copiar email",2500);});
