@@ -47,7 +47,7 @@ details p{margin:10px 0 0;color:var(--mut)}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
-{"@type":"ProfessionalService","name":"Schavel Design","url":"https://casianmiguelschavel-art.github.io/schavel-design/","email":"schavel.designweb@gmail.com","areaServed":"ES","description":"Recuperación de antiguos socios y prevención de bajas para gimnasios, boxes y estudios mediante mensajes de WhatsApp.","makesOffer":[{"@type":"Offer","name":"Campaña de recuperación de exsocios","price":"297","priceCurrency":"EUR"},{"@type":"Offer","name":"Sistema anti-bajas","priceSpecification":{"@type":"UnitPriceSpecification","minPrice":"150","maxPrice":"250","priceCurrency":"EUR","unitText":"mes"}}]},
+{"@type":"ProfessionalService","name":"Schavel Design","url":"https://casianmiguelschavel-art.github.io/schavel-design/","email":"schavel.designweb@gmail.com","telephone":"+34611534215","areaServed":"ES","description":"Recuperación de antiguos socios y prevención de bajas para gimnasios, boxes y estudios mediante mensajes de WhatsApp.","makesOffer":[{"@type":"Offer","name":"Campaña de recuperación de exsocios","price":"297","priceCurrency":"EUR"},{"@type":"Offer","name":"Sistema anti-bajas","priceSpecification":{"@type":"UnitPriceSpecification","minPrice":"150","maxPrice":"250","priceCurrency":"EUR","unitText":"mes"}}]},
 {"@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"¿Tengo que hacer algo yo?","acceptedAnswer":{"@type":"Answer","text":"Solo pasarnos la lista de exsocios y aprobar el mensaje y la oferta. El resto lo hacemos nosotros."}},
 {"@type":"Question","name":"¿Los mensajes salen desde mi número?","acceptedAnswer":{"@type":"Answer","text":"Sí, salen desde el WhatsApp de tu gimnasio, con tu nombre. Las respuestas te llegan directamente a ti."}},
@@ -139,9 +139,10 @@ details p{margin:10px 0 0;color:var(--mut)}
 
 <section class="band blue" id="contacto">
   <div class="wrap grid2" style="align-items:center">
-    <div><h2>Hablemos 10 minutos</h2><p style="margin:0">Cuéntanos cuántos socios tienes y te decimos qué podríamos hacer en tu centro. Sin compromiso.</p></div>
+    <div><h2>Hablemos 10 minutos</h2><p style="margin:0">Cuéntanos cuántos socios tienes y te decimos qué podríamos hacer en tu centro. Por WhatsApp, email o llamada al 611 53 42 15. Sin compromiso.</p></div>
     <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center">
       <a class="mail" href="mailto:schavel.designweb@gmail.com?subject=Quiero%20recuperar%20socios" data-ev="click_email">schavel.designweb@gmail.com</a>
+      <a class="btn red" data-wa href="https://wa.me/34611534215" target="_blank" rel="noopener">WhatsApp 611 53 42 15</a>
     </div>
   </div>
 </section>
@@ -153,6 +154,7 @@ details p{margin:10px 0 0;color:var(--mut)}
   </div>
 </footer>
 <script src="analytics.js"></script>
+<script src="whatsapp.js"></script>
 <script>
 {
   document.querySelectorAll("[data-ev]").forEach(a=>a.addEventListener("click",()=>window.sdTrack&&window.sdTrack(a.dataset.ev)));
