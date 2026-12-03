@@ -1,0 +1,54 @@
+/* VOICE confident small-business site for gym owners: plain, specific, no hype
+   IDEA a bumper plate set: competition blue field, chalk white, red plate accent
+   PICTURE a phone receiving the gym's message to an ex-member, beside the headline
+   COLOUR plate blue #1546d8 bands, white ground, ink #0e1424, red #e5332a accent; night #0b1020
+   TYPE Barlow Condensed 700 titles + Barlow text
+   LAYOUT blue hero with title left and phone right; white and tinted bands below; stacks on phones */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1020);--ink:light-dark(#0e1424,#eef1f8);--mut:light-dark(#4a5368,#a9b1c6);--blue:light-dark(#1546d8,#3d6cf0);--band:light-dark(#1546d8,#0f2a7a);--red:#e5332a;--panel:light-dark(#f1f4fb,#141b30);--line:light-dark(#d6dcea,#26304d);--chat:light-dark(#e9edf5,#1b2440)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+html{scroll-padding-top:80px}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Impact,sans-serif;font-weight:700;line-height:1.05;letter-spacing:-.01em;text-wrap:balance;margin:0}
+h1{font-size:clamp(36px,5.4vw,56px)}
+h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:14px}
+h3{font-size:22px;margin-bottom:6px}
+p{margin:0 0 14px;max-width:66ch}
+a{color:var(--blue)}
+img{max-width:100%}
+.band{padding-block:clamp(32px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.tint{background:var(--panel)}
+.blue{background:var(--band);color:#fff}
+.blue a{color:#fff}
+.nav{background:var(--band);color:#fff;padding:12px max(5vw,16px)}
+.nav .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px 20px}
+.logo{font:700 24px/1 "Barlow Condensed",sans-serif;color:#fff;text-decoration:none}
+.nav nav{display:flex;flex-wrap:wrap;gap:4px 18px}
+.nav nav a{color:#fff;text-decoration:none;font-weight:600;padding:10px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;border-radius:999px;font:600 17px Barlow,sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer}
+.btn.red{background:var(--red);color:#fff}
+.btn.ghost{border-color:currentColor;color:inherit;background:transparent}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,4vw,48px)}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:22px}
+.tint .card{background:var(--bg)}
+.card p{color:var(--mut);margin:0}
+.num{width:44px;height:44px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font:700 22px "Barlow Condensed",sans-serif;margin-bottom:12px}
+.muted{color:var(--mut)}
+footer{padding:28px max(5vw,16px);font-size:15px;color:var(--mut);border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+footer a{color:var(--mut)}
+.article{max-width:720px;margin:0 auto}
+.article h2{margin-top:36px}
+.article li{margin-bottom:8px}
+.cookie{position:fixed;left:16px;right:16px;bottom:16px;z-index:50;max-width:560px;margin:0 auto;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:16px;padding:16px;box-shadow:0 18px 40px -18px rgba(0,0,0,.45);font-size:15px}
+.cookie p{margin:0 0 12px}
+.cookie .row{display:flex;flex-wrap:wrap;gap:10px}
+.cookie button{min-height:44px;padding:8px 16px;border-radius:999px;font:600 15px Barlow,sans-serif;cursor:pointer;border:2px solid var(--blue)}
+.cookie .ok{background:var(--blue);color:#fff}
+.cookie .no{background:transparent;color:var(--ink)}
+@media (max-width:860px){.grid2,.grid3{grid-template-columns:minmax(0,1fr)}}
