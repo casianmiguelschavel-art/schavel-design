@@ -2,7 +2,7 @@
    Para activarlo, pega tu ID de medición de Google Analytics 4 entre las comillas (empieza por G-).
    Mientras esté vacío no se carga nada y no aparece ningún aviso. */
 (function () {
-  var GA_ID = "";
+  var GA_ID = "G-2ZDE8PYRWE";
   var KEY = "sd_cookies";
 
   function load() {
